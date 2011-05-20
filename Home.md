@@ -1,0 +1,1 @@
+Welcome to the verilog-6502 wiki!
