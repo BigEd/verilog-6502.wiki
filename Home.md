@@ -3,7 +3,7 @@ The 65Org16 is a CPU core very closely related to the familiar 6502:
 * with 32-bit address space (by using 16-bit bytes)
 * with no specific support for 8-bit bytes
 * with BCD mode not supported
-* and otherwise all opcodes and addressing modes like NMOS 6502
+* and otherwise all opcodes, except SED & CLD, and addressing modes are like the NMOS 6502
 * sign bit is bit 15, overflow bit is bit 14
 
 The idea is to get to a 32-bit address space with the least possible work, and the least possible debate about all the possible ways to enhance 6502, which always lead to a big discussion.
@@ -20,3 +20,4 @@ Other active projects seeking to extend the 6502 architecture include
 
 * André Fachat's [65k](http://www.6502.org/users/andre/65k/index.html) ([announcement thread](http://forum.6502.org/viewtopic.php?t=1671))
 * Ruud Baltissen's [RB6502](http://www.baltissen.org/newhtm/rb6502.htm) ([announcement thread](http://forum.6502.org/viewtopic.php?t=1675))
+* ElEctric_EyE's [65016](http://forum.6502.org/viewtopic.php?t=1842)
