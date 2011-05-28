@@ -14,7 +14,7 @@ Once we have a working 65Org16, we can take further branches, or forks, and purs
 
 The original fork and branch stays close to the NMOS 6502: other forks will extend, modify or reduce the instruction set or the architecture.
 
-* ElEctric_EyE's fork will add registers and discard BCD mode and the SED and CLD instruction.
+* [ElEctric_EyE's fork](https://github.com/ElEctric-EyE/verilog-6502) ([discussion thread](http://forum.6502.org/viewtopic.php?t=1842)) will add registers and discard BCD mode and the SED and CLD instruction.
 
 Any variant will surely need at least an assembler, and possibly a monitor, a disassembler, and so on. At least one high level language would be nice.
 
@@ -24,4 +24,3 @@ Other active projects seeking to extend the 6502 architecture include
 
 * André Fachat's [65k](http://www.6502.org/users/andre/65k/index.html) ([announcement thread](http://forum.6502.org/viewtopic.php?t=1671))
 * Ruud Baltissen's [RB6502](http://www.baltissen.org/newhtm/rb6502.htm) ([announcement thread](http://forum.6502.org/viewtopic.php?t=1675))
-* ElEctric_EyE's [65016](http://forum.6502.org/viewtopic.php?t=1842) (announcement and discussion thread)
