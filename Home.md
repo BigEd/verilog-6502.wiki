@@ -18,7 +18,7 @@ The original fork and branch stays close to the NMOS 6502: other forks will exte
 
 Any variant will surely need at least an assembler, and possibly a monitor, a disassembler, and so on. At least one high level language would be nice.
 
-The core name is a tribute to Mike Naberezny's [6502.org](http://6502.org) site.
+The core name is a tribute to Mike Naberezny's [6502.org](http://6502.org) site. [Here's the original announcement thread](http://forum.6502.org/viewtopic.php?t=1824).
 
 Other active projects seeking to extend the 6502 architecture include
 
