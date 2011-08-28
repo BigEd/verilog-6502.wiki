@@ -6,7 +6,7 @@ The 65Org16 is a CPU core very closely related to the familiar 6502:
 * and otherwise all opcodes and addressing modes are like the NMOS 6502
 * sign bit is bit 15, overflow bit is bit 14
 
-The idea is to get to a 32-bit address space with the least possible work, and the least possible debate about all the possible ways to enhance 6502, which always lead to a big discussion.
+The idea is to get to a 32-bit address space with the least effort, and the least debate about all the possible ways to enhance 6502, which always leads to a big discussion but usually with no concrete outcome.
 
 This project, in a branch of the verilog-6502, is based on Arlet Ottens' implementation of the 6502. But other implementations could be used as a basis.
 
@@ -17,6 +17,10 @@ The original fork and branch stays close to the NMOS 6502: other forks will exte
 * [ElEctric_EyE's fork](https://github.com/ElEctric-EyE/verilog-6502) ([discussion thread](http://forum.6502.org/viewtopic.php?t=1842)) will add registers and discard BCD mode and the SED and CLD instruction.
 
 Any variant will surely need at least an assembler, and possibly a monitor, a disassembler, and so on. At least one high level language would be nice.
+
+* There's a [fork of Mike Naberezny's py65 emulator](https://github.com/BigEd/py65) which models the 65Org16
+* Anton Treuenfels's [HXA assembler](http://home.earthlink.net/~hxa/) family [supports the 65Org16](http://home.earthlink.net/~hxa/docs/hxa_demo.htm#l12)
+* [Andrew John Jacob's](http://www.obelisk.demon.co.uk/) dev65 assembler has an [experimental pre-release](http://forum.6502.org/viewtopic.php?p=15144#15144) which supports the 65Org16
 
 The core name is a tribute to Mike Naberezny's [6502.org](http://6502.org) site. [Here's the original announcement thread](http://forum.6502.org/viewtopic.php?t=1824).
 
