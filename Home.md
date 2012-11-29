@@ -11,7 +11,7 @@ The 65Org16 is a CPU core very closely related to the familiar 6502:
 This project, now seen working on FPGA, is based on Arlet Ottens' implementation of the 6502 - but other implementations could be used as a basis.
 
 * there are two assemblers
-* there is an emulator
+* there are two emulators (with mini-assemblers)
 
 See below for details.
 
@@ -24,6 +24,8 @@ The original fork and branch stays close to the NMOS 6502: other forks will exte
 Any variant will surely need at least an assembler, and possibly a monitor, a disassembler, and so on. At least one high level language would be nice.
 
 * There's a [fork of Mike Naberezny's py65 emulator](https://github.com/BigEd/py65) which models the 65Org16 and includes a primitive assembler and disassembler
+* There's an [in-browser emulator] (http://biged.github.com/6502js/) forked from Nick Morgan's easy6502, which also emulates the 65Org32
+
 * Anton Treuenfels's [HXA assembler](http://home.earthlink.net/~hxa/) family [supports the 65Org16](http://home.earthlink.net/~hxa/docs/hxa_demo.htm#l12)
 * [Andrew John Jacob's](http://www.obelisk.demon.co.uk/) dev65 assembler has an [experimental pre-release](http://forum.6502.org/viewtopic.php?p=15144#15144) which supports the 65Org16
 
