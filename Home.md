@@ -8,7 +8,7 @@ The 65Org16 is a CPU core very closely related to the familiar 6502:
 
 (The idea is to get to a 32-bit address space with the least effort, and the least debate about all the possible ways to enhance 6502, which always leads to a big discussion but usually with no concrete outcome.)
 
-This project, now seen working on FPGA, is based on Arlet Ottens' implementation of the 6502 - but other implementations could be used as a basis.
+This project, now seen working on FPGA, is based on Arlet Ottens' implementation of the 6502 - but other implementations could be used as a basis. [Here's an index of forum discussions](http://forum.6502.org/viewtopic.php?t=1982) about it.
 
 * there are two assemblers
 * there are two emulators (with mini-assemblers)
